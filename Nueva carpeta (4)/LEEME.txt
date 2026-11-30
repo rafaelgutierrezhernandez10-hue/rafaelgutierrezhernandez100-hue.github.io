@@ -1,0 +1,34 @@
+EFIMEX | Cloud & AI — Guía de uso para exposición ejecutiva
+===========================================================
+
+1. CÓMO ABRIR LA APLICACIÓN (100 % OFFLINE)
+-------------------------------------------
+- Haz doble clic en el archivo: index.html
+- Se abrirá directamente en tu navegador (Chrome, Edge o Firefox) sin necesidad de internet ni servidor local.
+- IMPORTANTE: Si vas a llevar el proyecto a otra computadora o USB, copia la CARPETA COMPLETA (efimex-cloud-demo/), ya que incluye los estilos (css/), scripts (js/) y la librería de gráficas local (vendor/chart.umd.js).
+
+
+2. GUION SUGERIDO PARA LA EXPOSICIÓN
+------------------------------------
+Paso 1 — Página principal y Calculadora de mermas:
+  - Presenta la propuesta de valor en la portada (orden operativo + mejora continua + IA).
+  - Baja a la Calculadora intuitiva de mermas (#simulador).
+  - Usa los valores de ejemplo ($500,000 MXN de gasto mensual y 12 % de merma) o ajusta la barra deslizante y presiona "Calcular impacto".
+  - Muestra la pérdida anual ($720,000 MXN), el ahorro proyectado del 65 % ($468,000 MXN), el retorno estimado (35.5x), la recuperación (0.3 meses) y cómo se resalta automáticamente el Plan Premium.
+
+Paso 2 — Demo "EFIMEX Panel de control de IA" (Sección final):
+  - Baja hasta la sección final o haz clic en el botón verde "Demo Producto / IA" del menú superior (o en "Ver demo del Plan Deluxe").
+  - Muestra los KPIs y las dos gráficas de Alimentos del Norte S.A. (-42.5 %, $184,500 MXN, 94 %, 3.8x).
+  - Cambia el selector "Empresa de ejemplo" a "Plásticos Industriales MX" para mostrar cómo cambian en vivo los KPIs, las gráficas y las alertas de IA.
+
+Paso 3 — Asistente Inteligente y Optimización en vivo:
+  - Haz clic en 1 o 2 preguntas rápidas del Asistente Inteligente EFIMEX (por ejemplo: "¿Cómo reducir el exceso de inventario?" o "Generar plan de mejora semanal") o escribe una consulta libre.
+  - Presiona el botón naranja "Ejecutar Optimización IA" para mostrar frente a la audiencia cómo el sistema recalibra los puntos de reorden en vivo, agrega la proyección de diciembre en la gráfica y eleva los KPIs de ahorro.
+  - Si necesitas repetir la demo, usa el botón "Restablecer demo".
+
+
+3. DÓNDE EDITAR PRECIOS, EMPRESAS Y RESPUESTAS
+----------------------------------------------
+- Abre el archivo js/data.js con cualquier editor de texto.
+- En el bloque PLANS puedes cambiar los nombres, etiquetas y costos anuales de los planes (Diagnóstico, Premium y Deluxe).
+- En el bloque COMPANIES puedes editar los KPIs, series de gráficas, tarjetas de Insights IA y respuestas del Copiloto Lean AI.

@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EFIMEX | Panel de control e IA</title>
+  <meta name="description" content="EFIMEX: consultoría empresarial para reducir desperdicios, ordenar inventarios y ahorrar dinero con procesos claros e Inteligencia Artificial." />
+  <link rel="stylesheet" href="css/efimex.css" />
+</head>
+<body>
+  <!-- ===================== NAVBAR FIJA ===================== -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#inicio" class="brand" id="brandLink" aria-label="EFIMEX, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 20h18" />
+            <path d="M6 20V11" />
+            <path d="M11 20V5" />
+            <path d="M16 20v-6" />
+            <path d="M21 20V8" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">EFIMEX</span>
+          <span class="brand-sub">Consultoría Operativa + IA</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-link nav-link-home">Inicio</a>
+        <a href="#simulador" class="nav-link">Calculadora</a>
+        <a href="#planes" class="nav-link">Planes</a>
+        <a href="#demo-ia" id="navDemoBtn" class="nav-demo-btn"><span class="live-dot" aria-hidden="true"></span>Demo Producto / IA</a>
+      </nav>
+
+      <a href="#simulador" id="navCta" class="btn btn-accent nav-cta">
+        Solicitar diagnóstico
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         VISTA 1: PORTAL COMERCIAL Y SIMULADOR DE DIAGNÓSTICO
+         ========================================================= -->
+    <section id="portal">
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <span class="pill pill-emerald">
+              <span class="dot-static" aria-hidden="true"></span>
+              Consultoría empresarial · Procesos · Mejora continua · IA
+            </span>
+
+            <h1>Detén las fugas de dinero en tu negocio con orden operativo e Inteligencia Artificial</h1>
+
+            <p class="hero-lead">
+              Entramos directo a tu área de trabajo para ordenar bodegas, mejorar procesos y conectar la plataforma inteligente de EFIMEX: reducimos pérdidas desde la raíz con ahorros medibles mes a mes.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#simulador" class="btn btn-primary btn-lg">Calcular mis pérdidas</a>
+              <button type="button" class="btn btn-ghost btn-lg js-go-demo">Ver demo en vivo</button>
+            </div>
+
+            <dl class="hero-metrics">
+              <div>
+                <dt>Reducción de merma</dt>
+                <dd class="text-emerald">-42.5 % merma</dd>
+              </div>
+              <div>
+                <dt>Retorno promedio</dt>
+                <dd>3.8x retorno</dd>
+              </div>
+              <div>
+                <dt>Meta de ahorro</dt>
+                <dd class="text-orange">65 % menos pérdidas</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Tarjeta preview estática del dashboard -->
+          <div class="hero-preview" aria-label="Vista previa del panel EFIMEX IA">
+            <div class="preview-card">
+              <div class="preview-header">
+                <div class="preview-dots" aria-hidden="true">
+                  <span class="dot dot-orange"></span>
+                  <span class="dot dot-blue"></span>
+                  <span class="dot dot-emerald"></span>
+                </div>
+                <span class="preview-title">EFIMEX Panel IA · Empresa Modelo</span>
+              </div>
+
+              <div class="preview-kpis">
+                <div class="preview-kpi">
+                  <span class="preview-kpi-label">Ahorro trimestral</span>
+                  <strong class="preview-kpi-val">$184,500 MXN</strong>
+                  <span class="preview-kpi-sub text-emerald">↑ 94 % eficiencia en bodega</span>
+                </div>
+                <div class="preview-kpi">
+                  <span class="preview-kpi-label">Exactitud inventario</span>
+                  <strong class="preview-kpi-val">98.4 %</strong>
+                  <span class="preview-kpi-sub text-blue">Conteo y orden estándar</span>
+                </div>
+              </div>
+
+              <div class="preview-chart-box">
+                <div class="preview-chart-head">
+                  <span>Merma operativa mensual (%)</span>
+                  <span class="badge badge-emerald">Meta alcanzada</span>
+                </div>
+                <div class="preview-bars" aria-hidden="true">
+                  <div class="pbar-col">
+                    <div class="pbar pbar-orange" style="height: 86%"></div>
+                    <span>Jun</span>
+                  </div>
+                  <div class="pbar-col">
+                    <div class="pbar pbar-orange" style="height: 78%"></div>
+                    <span>Jul</span>
+                  </div>
+                  <div class="pbar-col">
+                    <div class="pbar pbar-blue" style="height: 62%"></div>
+                    <span>Ago</span>
+                  </div>
+                  <div class="pbar-col">
+                    <div class="pbar pbar-emerald" style="height: 50%"></div>
+                    <span>Sep</span>
+                  </div>
+                  <div class="pbar-col">
+                    <div class="pbar pbar-emerald" style="height: 40%"></div>
+                    <span>Oct</span>
+                  </div>
+                  <div class="pbar-col">
+                    <div class="pbar pbar-emerald" style="height: 32%"></div>
+                    <span>Nov</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="preview-ai-note">
+                <span class="badge badge-blue">IA Predictiva</span>
+                <p>Pedido automático activado: 35 % menos dinero detenido en bodega sin quedarte sin material.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CÓMO TRABAJAMOS -->
+      <section class="section section-alt" id="metodologia">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow text-emerald">Cómo trabajamos</span>
+            <h2>De revisar tu operación a controlarla con IA las 24 horas</h2>
+            <p class="section-desc">
+              Combinamos trabajo práctico en tu negocio con análisis inteligente para que el control no dependa de hojas de cálculo manuales.
+            </p>
+          </div>
+
+          <ol class="steps-grid">
+            <li class="step-card">
+              <span class="step-num">01</span>
+              <h3>Revisión en tu negocio</h3>
+              <p>Recorremos tus bodegas y áreas de trabajo para medir tiempos reales, consumos y detectar dónde se pierde dinero.</p>
+            </li>
+            <li class="step-card">
+              <span class="step-num">02</span>
+              <h3>Mapa del flujo de trabajo</h3>
+              <p>Trazamos el recorrido completo de tus materiales y calculamos cuánto cuesta cada pérdida para atender primero lo urgente.</p>
+            </li>
+            <li class="step-card">
+              <span class="step-num">03</span>
+              <h3>Orden y mejora continua</h3>
+              <p>Organizamos espacios y almacenes con métodos prácticos (5S), definimos pasos claros y capacitamos a tu equipo.</p>
+            </li>
+            <li class="step-card step-card-highlight">
+              <span class="step-num">04</span>
+              <h3>IA predictiva EFIMEX</h3>
+              <p>Conectamos tus inventarios en la nube para anticipar faltantes, detectar consumos inusuales y apoyar tus decisiones.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- SIMULADOR DE PÉRDIDAS Y AHORRO (CALCULADORA DE MERMAS) -->
+      <section class="section" id="simulador">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow text-orange">Calculadora intuitiva de mermas</span>
+            <h2>Calcula cuánto dinero pierde tu empresa en mermas cada año</h2>
+            <p class="section-desc">
+              La <strong>merma</strong> es el material, mercancía o producto que se desperdicia, caduca, se daña o se pierde. Escribe cuánto gastas al mes y qué porcentaje se desperdicia para ver cuánto pierdes y cuánto puedes ahorrar con EFIMEX (65 % menos pérdidas).
+            </p>
+          </div>
+
+          <div class="sim-layout">
+            <!-- Formulario -->
+            <form id="simForm" class="card sim-form" novalidate>
+              <h3>Datos de tu negocio</h3>
+
+              <div class="field">
+                <label for="gasto">1. ¿Cuánto gastas al mes en mercancía o materiales? (MXN)</label>
+                <input
+                  id="gasto"
+                  name="gasto"
+                  type="number"
+                  value="500000"
+                  min="10000"
+                  max="100000000"
+                  step="1000"
+                  inputmode="numeric"
+                  aria-describedby="gastoHelp gastoError"
+                />
+                <p id="gastoHelp" class="field-help">= $500,000 MXN</p>
+                <p id="gastoError" class="field-error" hidden></p>
+              </div>
+
+              <div class="field">
+                <div class="field-row">
+                  <label for="merma">2. Porcentaje que se pierde o desperdicia (merma %)</label>
+                  <span class="badge badge-orange" id="mermaBadge">12 %</span>
+                </div>
+                <input
+                  id="merma"
+                  name="merma"
+                  type="number"
+                  value="12"
+                  min="0.5"
+                  max="60"
+                  step="0.5"
+                  inputmode="decimal"
+                  aria-describedby="mermaHelp mermaError"
+                />
+                <input
+                  id="mermaRange"
+                  type="range"
+                  value="12"
+                  min="0.5"
+                  max="60"
+                  step="0.5"
+                  aria-label="Ajustar porcentaje estimado de merma"
+                  class="range-input"
+                />
+                <div class="slider-scale" aria-hidden="true">
+                  <span>0.5 % (Pérdida mínima)</span>
+                  <span>12 % (Promedio)</span>
+                  <span>60 % (Pérdida crítica)</span>
+                </div>
+                <div id="mermaHelp" class="merma-hint">
+                  <strong>¿Cómo funciona?</strong> A <strong>mayor porcentaje de merma, mayor es la pérdida de dinero</strong> (0 % = sin pérdidas; entre más sube la barra, más dinero pierdes al año). Presiona <strong>Calcular impacto</strong> para ver el monto exacto.
+                </div>
+                <p id="mermaError" class="field-error" hidden></p>
+              </div>
+
+              <button type="submit" id="btnCalcular" class="btn btn-primary btn-block btn-lg">
+                Calcular impacto
+              </button>
+            </form>
+
+            <!-- Panel de resultados -->
+            <div id="simResultados" class="card sim-results" aria-live="polite">
+              <div id="simPlaceholder" class="sim-placeholder">
+                <span class="badge badge-blue">Resumen de tu dinero</span>
+                <h3>Resultado de tu diagnóstico</h3>
+                <p>Ingresa tus datos a la izquierda y presiona <strong>Calcular impacto</strong> para conocer cuánto dinero pierdes al mes y al año, cuánto puedes ahorrar con EFIMEX y qué plan te conviene.</p>
+                <p id="simPendingNote" class="sim-pending-note" hidden></p>
+              </div>
+
+              <div id="simResultsBody" class="sim-results-body" hidden>
+                <div class="sim-results-header">
+                  <div>
+                    <span class="eyebrow text-emerald">Resumen financiero estimado</span>
+                    <h3>Lo que pierdes hoy vs. lo que ahorras</h3>
+                  </div>
+                  <span class="badge badge-emerald" id="resPlanChip">Plan recomendado</span>
+                </div>
+
+                <div class="sim-metrics-grid">
+                  <div class="sim-metric">
+                    <span>Dinero que pierdes cada mes</span>
+                    <strong id="resPerdidaMensual">$0 MXN</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span>Dinero que pierdes al año</span>
+                    <strong id="resPerdidaAnual" class="text-orange">$0 MXN</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span>Ahorro anual con EFIMEX (65 %)</span>
+                    <strong id="resAhorroAnual" class="text-emerald">$0 MXN</strong>
+                  </div>
+                  <div class="sim-metric">
+                    <span>Merma que quedaría tras mejorar</span>
+                    <strong id="resMermaResidual">0 %</strong>
+                  </div>
+                </div>
+
+                <p id="resExplain" class="sim-explain"></p>
+
+                <!-- 2 barras CSS comparativas -->
+                <div class="sim-bars">
+                  <div class="sim-bar-item">
+                    <div class="sim-bar-labels">
+                      <span>Pérdida anual sin control (100 %)</span>
+                      <strong id="barLabelActual">$0 MXN</strong>
+                    </div>
+                    <div class="sim-bar-track">
+                      <div class="sim-bar-fill sim-bar-orange" style="width: 100%"></div>
+                    </div>
+                  </div>
+                  <div class="sim-bar-item">
+                    <div class="sim-bar-labels">
+                      <span>Pérdida restante con EFIMEX (35 %)</span>
+                      <strong id="barLabelResidual">$0 MXN</strong>
+                    </div>
+                    <div class="sim-bar-track">
+                      <div class="sim-bar-fill sim-bar-emerald" style="width: 35%"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="sim-recommendation">
+                  <div class="sim-rec-stats">
+                    <div>
+                      <span>Plan recomendado</span>
+                      <strong id="resPlanNombre">Plan Premium</strong>
+                    </div>
+                    <div>
+                      <span>Retorno (ROI)</span>
+                      <strong id="resRoi" class="text-emerald">0.0x</strong>
+                    </div>
+                    <div>
+                      <span>Se paga solo en</span>
+                      <strong id="resPayback">0.0 meses</strong>
+                    </div>
+                  </div>
+                  <button type="button" id="btnVerPlan" class="btn btn-accent">
+                    Ver plan recomendado
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLANES DE SERVICIO (PRICING CARDS) -->
+      <section class="section section-alt" id="planes">
+        <div class="container">
+          <div class="section-head section-head-center">
+            <span class="eyebrow text-orange">Planes de servicio</span>
+            <h2>Elige el nivel de intervención y tecnología para tu planta</h2>
+            <p class="section-desc">
+              Inversión referencial en pesos mexicanos. Todos los planes parten de medición verificable en tu operación.
+            </p>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- Plan Diagnóstico (Básico) -->
+            <article class="card price-card" id="card-diagnostico" data-plan="diagnostico">
+              <div class="price-badges">
+                <span class="badge badge-neutral">Básico</span>
+                <span class="badge badge-emerald plan-recommended-badge" hidden>Recomendado para ti</span>
+              </div>
+              <h3>Plan Diagnóstico</h3>
+              <p class="price-subtitle">Revisión inicial del negocio</p>
+              <div class="price-amount">
+                <strong>$500 MXN</strong>
+                <span>por 2 semanas</span>
+              </div>
+              <ul class="price-features">
+                <li>Auditoría de 2 semanas</li>
+                <li>Diagnóstico del estado actual</li>
+                <li>Mapa de flujo y pérdidas</li>
+              </ul>
+              <a href="#contacto-cta" class="btn btn-ghost btn-block">Solicitar diagnóstico</a>
+            </article>
+
+            <!-- Plan Premium (Implementación) -->
+            <article class="card price-card" id="card-premium" data-plan="premium">
+              <div class="price-badges">
+                <span class="badge badge-blue">Implementación</span>
+                <span class="badge badge-emerald plan-recommended-badge" hidden>Recomendado para ti</span>
+              </div>
+              <h3>Plan Premium</h3>
+              <p class="price-subtitle">Mejora y control en operación</p>
+              <div class="price-amount">
+                <strong>$1,099 MXN</strong>
+                <span>/mes</span>
+              </div>
+              <ul class="price-features">
+                <li>Todo lo del Básico</li>
+                <li>Diseño de tableros de control</li>
+                <li>Orden y limpieza estándar (5S)</li>
+                <li>Capacitación operativa al personal</li>
+              </ul>
+              <a href="#contacto-cta" class="btn btn-primary btn-block">Solicitar implementación</a>
+            </article>
+
+            <!-- Plan Deluxe (Acompañamiento + EFIMEX IA) -->
+            <article class="card price-card price-card-deluxe" id="card-deluxe" data-plan="deluxe">
+              <div class="price-badges">
+                <span class="badge badge-orange">Incluye EFIMEX IA</span>
+                <span class="badge badge-emerald plan-recommended-badge" hidden>Recomendado para ti</span>
+              </div>
+              <h3>Plan Deluxe</h3>
+              <p class="price-subtitle">Acompañamiento + EFIMEX IA</p>
+              <div class="price-amount">
+                <strong>$1,699 MXN</strong>
+                <span>/mes</span>
+              </div>
+              <ul class="price-features">
+                <li>Todo lo del Premium</li>
+                <li>Plataforma en la nube con Inteligencia Artificial predictiva</li>
+                <li>Alertas de gastos y consumos inusuales</li>
+                <li>Asistente operativo 24/7</li>
+              </ul>
+              <button type="button" class="btn btn-accent btn-block js-go-demo">
+                Ver demo del Plan Deluxe
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANDA CTA FINAL -->
+      <section class="section" id="contacto-cta">
+        <div class="container">
+          <div class="cta-band">
+            <div class="cta-band-copy">
+              <span class="eyebrow text-emerald">Contacto directo</span>
+              <h2>¿Listo para revisar tus almacenes y operación en vivo?</h2>
+              <p>Agenda una sesión de 30 minutos o prueba la simulación del Plan Deluxe en el EFIMEX Panel de control de IA más abajo.</p>
+              <div class="cta-actions">
+                <button type="button" class="btn btn-primary btn-lg js-go-demo">Explorar Panel de IA EFIMEX</button>
+                <a href="mailto:contacto@efimex.com.mx" class="btn btn-ghost btn-lg">Enviar correo</a>
+              </div>
+            </div>
+            <ul class="cta-contact-list">
+              <li>
+                <span class="cta-label">Correo corporativo</span>
+                <a href="mailto:contacto@efimex.com.mx">contacto@efimex.com.mx</a>
+              </li>
+              <li>
+                <span class="cta-label">Teléfono</span>
+                <a href="tel:+529222336222">+52 922 233 6222</a>
+              </li>
+              <li>
+                <span class="cta-label">Oficina operativa</span>
+                <span>Minatitlán, Veracruz, México</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <div class="section-divider" role="separator" aria-label="Simulación del producto final">
+      <span class="divider-line" aria-hidden="true"></span>
+      <span class="divider-label"><span class="live-dot" aria-hidden="true"></span>Demo del producto final · EFIMEX Panel de IA</span>
+      <span class="divider-line divider-line-right" aria-hidden="true"></span>
+    </div>
+
+    <!-- =========================================================
+         VISTA 2: DEMO DEL PRODUCTO FINAL — EFIMEX PANEL DE CONTROL DE IA
+         ========================================================= -->
+    <section id="demo-ia" class="demo-section" aria-labelledby="demoTitle">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow text-orange">Demo Producto / IA</span>
+          <h2>Así funciona EFIMEX Panel de control de IA en un negocio real</h2>
+          <p class="section-desc">Simulación interactiva del Plan Deluxe: cambia de empresa, pregunta al asistente inteligente y prueba la optimización en vivo.</p>
+        </div>
+
+        <!-- Barra superior del dashboard -->
+        <div class="dash-topbar card">
+          <div class="dash-title-group">
+            <div class="dash-title-row">
+              <h2 id="demoTitle">EFIMEX Panel de control de IA</h2>
+              <span class="badge badge-orange">Plan Deluxe</span>
+            </div>
+            <p class="dash-live">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span>En vivo · Actualizado <strong id="syncClock">--:--:--</strong></span>
+            </p>
+          </div>
+
+          <div class="dash-controls">
+            <div class="select-wrap">
+              <label for="empresa">Empresa de ejemplo</label>
+              <select id="empresa" name="empresa">
+                <option value="alimentos">Alimentos del Norte S.A.</option>
+                <option value="plasticos">Plásticos Industriales MX</option>
+              </select>
+            </div>
+            <button type="button" id="btnResetDemo" class="btn btn-ghost">
+              Restablecer demo
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Tarjetas KPI -->
+        <div class="kpi-grid">
+          <article class="card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Reducción de Merma</span>
+              <span class="badge badge-emerald kpi-delta" id="badgeMerma" hidden></span>
+            </div>
+            <strong class="kpi-value text-emerald" id="kpiMerma">-42.5%</strong>
+            <p class="kpi-sub" id="subMerma">Respecto al diagnóstico inicial</p>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Ahorro Trimestral</span>
+              <span class="badge badge-emerald kpi-delta" id="badgeAhorro" hidden></span>
+            </div>
+            <strong class="kpi-value" id="kpiAhorro">$184,500 MXN</strong>
+            <p class="kpi-sub" id="subAhorro">Dinero recuperado en materiales</p>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Eficiencia de Almacén</span>
+              <span class="badge badge-emerald kpi-delta" id="badgeEficiencia" hidden></span>
+            </div>
+            <strong class="kpi-value" id="kpiEficiencia">94%</strong>
+            <p class="kpi-sub" id="subEficiencia">Exactitud y orden en bodega</p>
+          </article>
+
+          <article class="card kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-label">Retorno de inversión (ROI)</span>
+              <span class="badge badge-emerald kpi-delta" id="badgeRoi" hidden></span>
+            </div>
+            <strong class="kpi-value text-orange" id="kpiRoi">3.8x</strong>
+            <p class="kpi-sub" id="subRoi">Retorno comprobado sobre lo invertido</p>
+          </article>
+        </div>
+
+        <!-- Gráficas Chart.js -->
+        <div class="charts-grid">
+          <article class="card chart-card chart-card-wide">
+            <div class="chart-head">
+              <div>
+                <h2>Antes vs. Después de EFIMEX</h2>
+                <p>Porcentaje de merma mensual frente a la meta</p>
+              </div>
+              <span class="badge badge-blue" id="chartCompanyTag">Alimentos del Norte S.A.</span>
+            </div>
+            <div class="chart-canvas-wrap" id="wrapAntesDespues">
+              <canvas id="chartAntesDespues" aria-label="Gráfica Antes vs Después de EFIMEX"></canvas>
+            </div>
+          </article>
+
+          <article class="card chart-card">
+            <div class="chart-head">
+              <div>
+                <h2>Causas de merma eliminadas</h2>
+                <p>En qué se logró ahorrar más dinero</p>
+              </div>
+            </div>
+            <div class="chart-canvas-wrap" id="wrapCausas">
+              <canvas id="chartCausas" aria-label="Gráfica de dona de causas de merma eliminadas"></canvas>
+            </div>
+          </article>
+        </div>
+
+        <!-- Panel de Acción: Ejecutar Optimización IA -->
+        <section class="card opt-panel" aria-label="Motor de optimización en vivo">
+          <div class="opt-header">
+            <div>
+              <span class="eyebrow text-orange">Motor EFIMEX IA en tiempo real</span>
+              <h2>Ajuste inteligente de inventarios y pedidos</h2>
+              <p>Simula cómo el sistema recalcula automáticamente tus existencias mínimas y actualiza tus indicadores en vivo.</p>
+            </div>
+            <button type="button" id="btnOptimize" class="btn btn-accent btn-lg opt-btn">
+              ⚡ Ejecutar Optimización IA
+            </button>
+          </div>
+
+          <div id="optProgressPanel" class="opt-progress" hidden>
+            <div class="opt-progress-head">
+              <span id="optStatusText">Iniciando ajuste...</span>
+              <strong id="optPercentText">0 %</strong>
+            </div>
+            <div class="opt-track">
+              <div id="optProgressBar" class="opt-fill" style="width: 0%"></div>
+            </div>
+            <ul id="optSteps" class="opt-steps"></ul>
+          </div>
+        </section>
+
+        <!-- Módulo Recomendaciones IA -->
+        <section class="ai-section" aria-label="Recomendaciones de EFIMEX IA">
+          <div class="ai-section-head">
+            <div>
+              <span class="eyebrow text-emerald">Recomendaciones de EFIMEX IA</span>
+              <h2>Panel de Predicción y Alertas IA</h2>
+            </div>
+            <p class="ai-section-sub">Avisos generados según consumos por turno y demanda esperada.</p>
+          </div>
+
+          <div id="insightsGrid" class="insights-grid"></div>
+        </section>
+
+        <!-- Mini Chat Asistente Inteligente -->
+        <section class="card copilot-card" aria-label="Asistente Inteligente EFIMEX">
+          <div class="copilot-head">
+            <div>
+              <span class="eyebrow text-blue">Asistente operativo 24/7</span>
+              <h2>Asistente Inteligente EFIMEX</h2>
+              <p>Escribe una pregunta o elige una opción rápida para obtener un plan práctico con los datos de <strong id="copilotCompanyName">Alimentos del Norte S.A.</strong>.</p>
+            </div>
+            <span class="badge badge-emerald">Modelo activo</span>
+          </div>
+
+          <div id="chatHistory" class="chat-history" aria-live="polite"></div>
+
+          <div class="quick-questions" role="group" aria-label="Preguntas rápidas al asistente">
+            <button type="button" class="chip-btn" data-question="¿Cómo reducir el exceso de inventario?">
+              ¿Cómo reducir el exceso de inventario?
+            </button>
+            <button type="button" class="chip-btn" data-question="¿Dónde se pierde más dinero?">
+              ¿Dónde se pierde más dinero?
+            </button>
+            <button type="button" class="chip-btn" data-question="Generar plan de mejora semanal">
+              Generar plan de mejora semanal
+            </button>
+          </div>
+
+          <form id="chatForm" class="chat-form">
+            <label for="chatInput" class="sr-only">Escribe tu consulta para el Asistente Inteligente EFIMEX</label>
+            <input
+              id="chatInput"
+              type="text"
+              placeholder="Ej. ¿Cómo reducir el exceso de inventario?"
+              autocomplete="off"
+            />
+            <button type="submit" id="chatSend" class="btn btn-primary">Enviar</button>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>EFIMEX</strong> · Consultoría en Optimización de Insumos, Reingeniería y Control de Inventarios</p>
+      <p class="footer-note">Simulación con datos ficticios para fines de exposición ejecutiva.</p>
+    </div>
+  </footer>
+
+  <!-- Toast global -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts locales + respaldo CDN para Chart.js -->
+  <script src="vendor/chart.umd.js"></script>
+  <script>
+    if (!window.Chart) {
+      document.write('<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"><\/script>');
+    }
+  </script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
